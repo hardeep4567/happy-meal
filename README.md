@@ -1,11 +1,12 @@
 # Happy Meal
 
-A recipe discovery app built with Next.js. Browse and search meals from TheMealDB, view recipe details, and save favorites in your browser.
+A frontend recipe discovery app built with Next.js. Browse and search meals from TheMealDB, view recipe details, and save favorites in your browser.
+
+No database or backend setup is required.
 
 ## Requirements
 
 - Node.js (compatible with Next.js 16)
-- PostgreSQL
 
 ## Getting started
 
@@ -13,12 +14,6 @@ Install the dependencies:
 
 ```bash
 npm install
-```
-
-Create a `.env.local` file in the project root and set the PostgreSQL connection string:
-
-```env
-DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:5432/app_db
 ```
 
 Start the development server:
@@ -29,7 +24,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-The app retrieves recipe data from TheMealDB. The `/api/health` endpoint checks the PostgreSQL connection.
+The app retrieves recipe data from TheMealDB and stores favorites in the browser.
 
 ## Available scripts
 
