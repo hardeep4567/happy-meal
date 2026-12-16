@@ -72,7 +72,6 @@
     --spacing: .25rem;
     --container-lg: 32rem;
     --container-4xl: 56rem;
-    --container-5xl: 64rem;
     --text-sm: .875rem;
     --text-sm--line-height: calc(1.25 / .875);
     --text-2xl: 1.5rem;
@@ -427,14 +426,6 @@
     bottom: calc(var(--spacing) * 4);
   }
 
-  .bottom-6 {
-    bottom: calc(var(--spacing) * 6);
-  }
-
-  .-left-4 {
-    left: calc(var(--spacing) * -4);
-  }
-
   .left-4 {
     left: calc(var(--spacing) * 4);
   }
@@ -578,16 +569,8 @@
     display: none;
   }
 
-  .inline-block {
-    display: inline-block;
-  }
-
   .inline-flex {
     display: inline-flex;
-  }
-
-  .table {
-    display: table;
   }
 
   .aspect-\[4\/3\] {
@@ -730,10 +713,6 @@
     width: 240px;
   }
 
-  .w-\[min\(290px\,82vw\)\] {
-    width: min(290px, 82vw);
-  }
-
   .w-\[min\(310px\,calc\(100\%-2rem\)\)\] {
     width: min(310px, 100% - 2rem);
   }
@@ -744,10 +723,6 @@
 
   .max-w-4xl {
     max-width: var(--container-4xl);
-  }
-
-  .max-w-5xl {
-    max-width: var(--container-5xl);
   }
 
   .max-w-\[14ch\] {
@@ -1841,11 +1816,6 @@
     letter-spacing: .1em;
   }
 
-  .tracking-\[0\.12em\] {
-    --tw-tracking: .12em;
-    letter-spacing: .12em;
-  }
-
   .tracking-\[0\.13em\] {
     --tw-tracking: .13em;
     letter-spacing: .13em;
@@ -1983,11 +1953,6 @@
 
   .shadow-\[0_24px_56px_-26px_rgba\(34\,26\,20\,0\.8\)\] {
     --tw-shadow: 0 24px 56px -26px var(--tw-shadow-color, #221a14cc);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-
-  .shadow-\[0_30px_60px_-32px_rgba\(34\,26\,20\,0\.7\)\] {
-    --tw-shadow: 0 30px 60px -32px var(--tw-shadow-color, #221a14b3);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
@@ -2237,12 +2202,6 @@
   }
 
   @media (min-width: 40rem) {
-    .sm\:-left-8 {
-      left: calc(var(--spacing) * -8);
-    }
-  }
-
-  @media (min-width: 40rem) {
     .sm\:left-6 {
       left: calc(var(--spacing) * 6);
     }
@@ -2403,12 +2362,6 @@
   @media (min-width: 64rem) {
     .lg\:bottom-8 {
       bottom: calc(var(--spacing) * 8);
-    }
-  }
-
-  @media (min-width: 64rem) {
-    .lg\:-left-14 {
-      left: calc(var(--spacing) * -14);
     }
   }
 

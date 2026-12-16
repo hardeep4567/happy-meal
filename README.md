@@ -26,6 +26,12 @@ Open [http://localhost:3000](http://localhost:3000).
 
 The app retrieves recipe data from TheMealDB and stores favorites in the browser.
 
+## Deploy to Netlify
+
+1. Push this project to a Git provider and import the repository in Netlify.
+2. Keep the base directory at the project root. Netlify uses `npm run build` from `netlify.toml` and detects Next.js automatically.
+3. Deploy the site. No database credentials or other environment variables are needed.
+
 ## Available scripts
 
 - `npm run dev` — start the development server

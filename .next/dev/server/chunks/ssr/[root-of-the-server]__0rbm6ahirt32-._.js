@@ -921,11 +921,11 @@ const api = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axio
     }
 });
 api.interceptors.response.use((response)=>response, (error)=>{
-    let message = "Something went wrong while talking to the recipe database.";
+    let message = "Something went wrong while talking to the recipe service.";
     if (error.code === "ECONNABORTED" || error.code === "ETIMEDOUT") {
         message = "The request timed out. Please try again.";
     } else if (error.response) {
-        message = error.response.status === 404 ? "We couldn't find that recipe." : `The recipe database responded with an error (${error.response.status}).`;
+        message = error.response.status === 404 ? "We couldn't find that recipe." : `The recipe service responded with an error (${error.response.status}).`;
     } else if (error.request) {
         message = "Network error — please check your connection and try again.";
     }
